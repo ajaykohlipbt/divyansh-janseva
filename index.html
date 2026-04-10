@@ -14,11 +14,16 @@ body{background:#f4f7fb;scroll-behavior:smooth;}
 
 /* NAVBAR */
 nav{
-display:flex;justify-content:space-between;
+display:flex;justify-content:space-between;align-items:center;
 padding:15px 30px;background:#0d6efd;color:white;
 position:sticky;top:0;z-index:1000;
 }
-nav a{color:white;margin-left:15px;text-decoration:none;cursor:pointer;}
+.logo{
+display:flex;align-items:center;
+}
+.logo img{
+height:40px;margin-right:10px;
+}
 
 /* HERO */
 .hero{
@@ -30,11 +35,12 @@ display:flex;flex-direction:column;justify-content:center;align-items:center;
 color:white;text-align:center;
 }
 .hero h2{font-size:42px;}
+.hero p{margin:10px;font-size:18px;}
 
 /* BUTTON */
 .btn{
-padding:12px 25px;margin:5px;border-radius:5px;
-color:white;text-decoration:none;cursor:pointer;
+padding:12px 25px;margin:5px;border-radius:6px;
+color:white;text-decoration:none;cursor:pointer;font-weight:bold;
 }
 .call{background:#007bff;}
 .whatsapp{background:#25D366;}
@@ -51,10 +57,9 @@ gap:20px;
 }
 .card{
 background:white;padding:25px;border-radius:12px;text-align:center;
-transition:0.4s;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.4s;box-shadow:0 5px 15px rgba(0,0,0,0.1);
 }
-.card:hover{transform:scale(1.05);}
+.card:hover{transform:translateY(-10px);}
 .card i{font-size:35px;color:#0d6efd;margin-bottom:10px;}
 
 /* BANK */
@@ -62,29 +67,18 @@ box-shadow:0 5px 15px rgba(0,0,0,0.1);
 
 /* IMAGE */
 .shop-img{
-width:100%;
-max-width:400px;
-display:block;
-margin:20px auto;
-border-radius:10px;
+width:100%;max-width:400px;
+margin:20px auto;border-radius:10px;display:block;
 }
 
-/* CONTACT POPUP */
+/* POPUP */
 .popup{
-display:none;
-position:fixed;
+display:none;position:fixed;
 top:50%;left:50%;
 transform:translate(-50%,-50%);
-background:white;
-padding:20px;
-border-radius:10px;
+background:white;padding:20px;border-radius:10px;
 box-shadow:0 0 20px rgba(0,0,0,0.3);
-text-align:center;
-z-index:999;
-}
-.popup button{
-margin-top:10px;
-padding:5px 10px;
+text-align:center;z-index:999;
 }
 
 /* FOOTER */
@@ -92,11 +86,12 @@ footer{
 background:#222;color:white;text-align:center;padding:15px;
 }
 
-/* WHATSAPP FLOAT */
+/* FLOAT */
 .float{
 position:fixed;bottom:20px;right:20px;
 background:#25D366;color:white;
 padding:15px;border-radius:50%;
+font-size:22px;
 }
 </style>
 </head>
@@ -105,7 +100,10 @@ padding:15px;border-radius:50%;
 
 <!-- NAVBAR -->
 <nav>
-<h1>DIVYANSH JANSEVA KENDRA</h1>
+<div class="logo">
+<img src="logo.png">
+<h2>DIVYANSH JANSEVA KENDRA</h2>
+</div>
 <div>
 <a onclick="scrollToSection('services')">Services</a>
 <a onclick="scrollToSection('bank')">Banking</a>
@@ -118,7 +116,7 @@ padding:15px;border-radius:50%;
 <h2>DIVYANSH JANSEVA KENDRA</h2>
 <p>All Government & Banking Services Available</p>
 <button class="btn call" onclick="showContact()">Call Now</button>
-<a class="btn whatsapp" href="https://wa.me/917830746704">WhatsApp</a>
+<a class="btn whatsapp" href="https://wa.me/917055334342">WhatsApp</a>
 </div>
 
 <!-- SERVICES -->
@@ -141,7 +139,7 @@ padding:15px;border-radius:50%;
 <p>Cash Deposit / Withdrawal | AEPS | Balance Check</p>
 </section>
 
-<!-- SHOP IMAGE -->
+<!-- SHOP -->
 <section>
 <h2>Our Shop</h2>
 <img src="https://images.unsplash.com/photo-1581091012184-5c64f0d5e3b1" class="shop-img">
@@ -151,7 +149,8 @@ padding:15px;border-radius:50%;
 <div id="contactPopup" class="popup">
 <h3>Contact Us</h3>
 <p>📞 7055334342</p>
-<p>📲 7830746704</p>
+<p>📞 7830746704</p>
+<p>📲 WhatsApp: 7055334342</p>
 <button onclick="closePopup()">Close</button>
 </div>
 
@@ -165,7 +164,9 @@ padding:15px;border-radius:50%;
 © 2026 DIVYANSH JANSEVA KENDRA
 </footer>
 
-<a href="https://wa.me/917830746704" class="float"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="https://wa.me/917055334342" class="float">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
 
 <script>
 function showContact(){
