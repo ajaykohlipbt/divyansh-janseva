@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divyansh Jan Seva Kendra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f7fb;scroll-behavior:smooth;}
+
+/* NAVBAR */
+nav{
+display:flex;justify-content:space-between;
+padding:15px 30px;background:#0d6efd;color:white;
+position:sticky;top:0;z-index:1000;
+}
+nav a{color:white;margin-left:15px;text-decoration:none;}
+
+/* HERO */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1601597111158-2fceff292cdc');
+background-size:cover;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+color:white;text-align:center;
+animation:fadeIn 2s;
+}
+.hero h2{font-size:42px;}
+.hero p{margin:10px;}
+
+.btn{
+padding:12px 25px;margin:5px;border-radius:5px;
+color:white;text-decoration:none;
+}
+.call{background:#007bff;}
+.whatsapp{background:#25D366;}
+
+/* SECTION */
+section{padding:60px 20px;}
+h2{text-align:center;margin-bottom:30px;color:#0d6efd;}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.card{
+background:white;padding:25px;border-radius:12px;text-align:center;
+transition:0.4s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+.card i{
+font-size:35px;color:#0d6efd;margin-bottom:10px;
+}
+
+/* BANK */
+.bank{
+background:#e9f2ff;text-align:center;border-radius:10px;
+padding:40px;margin:20px;
+animation:fadeIn 2s;
+}
+
+/* CONTACT */
+.contact{text-align:center;}
+
+/* MAP */
+iframe{width:100%;height:300px;border-radius:10px;}
+
+/* FOOTER */
+footer{
+background:#222;color:white;text-align:center;padding:15px;
+}
+
+/* WHATSAPP FLOAT */
+.float{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:15px;border-radius:50%;
+font-size:22px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h1>Divyansh Kendra</h1>
+<div>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Banking</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h2>Jan Seva Kendra & Banking Services</h2>
+<p>Har sarkari aur banking kaam ek hi jagah</p>
+<a class="btn call" href="tel:7055334342">Call Now</a>
+<a class="btn whatsapp" href="https://wa.me/917830746704">WhatsApp</a>
+</div>
+
+<!-- SERVICES -->
+<section>
+<h2>Our Services</h2>
+<div class="services">
+<div class="card"><i class="fa-solid fa-id-card"></i><p>Aadhaar Services</p></div>
+<div class="card"><i class="fa-solid fa-credit-card"></i><p>PAN Card</p></div>
+<div class="card"><i class="fa-solid fa-bolt"></i><p>Bill Payment</p></div>
+<div class="card"><i class="fa-solid fa-file"></i><p>Online Forms</p></div>
+<div class="card"><i class="fa-solid fa-car"></i><p>Driving License</p></div>
+<div class="card"><i class="fa-solid fa-copy"></i><p>Photocopy</p></div>
+</div>
+</section>
+
+<!-- BANKING -->
+<section class="bank">
+<h2>Banking Services</h2>
+<p><b>Authorized Banking Service Provider</b></p>
+<p>
+Cash Deposit / Withdrawal<br>
+Money Transfer (AEPS)<br>
+Balance Check / Mini Statement<br>
+Fino Payments Bank Services Available
+</p>
+</section>
+
+<!-- ABOUT -->
+<section>
+<h2>About Us</h2>
+<p style="text-align:center;">
+Divyansh Jan Seva Kendra Pilibhit me ek trusted digital aur banking seva kendra hai.<br>
+14 March 2022 se lagatar seva pradan kar raha hai.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<h2>Contact</h2>
+<p>Near Thakur Dwara Mandir, Piparia Agru, Pilibhit – 262001</p>
+<p>Call: 7055334342</p>
+<p>WhatsApp: 7830746704</p>
+</section>
+
+<!-- MAP -->
+<section>
+<h2>Our Location</h2>
+<iframe src="https://maps.google.com/maps?q=pilibhit&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Divyansh Jan Seva Kendra
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/917830746704" class="float"><i class="fa-brands fa-whatsapp"></i></a>
+
+</body>
+</html>
